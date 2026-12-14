@@ -1,6 +1,6 @@
 import os, bisect
 n, = os.listdir('/input')
-a = map(int, open('/input/'+n).read().split())
+a=map(int, open('/input/'+n).read().split())
 for i in range(next(a)):
     s = []
     for i in range(next(a)):
